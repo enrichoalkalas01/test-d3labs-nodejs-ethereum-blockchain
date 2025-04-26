@@ -26,7 +26,7 @@ Project ini adalah REST API sederhana menggunakan **Node.js** dan **Ethers.js** 
 
 1. **Clone repository ini**
    ```bash
-   git clone https://github.com/username/bayc-eth-balance-tracker.git
+   git clone [https://github.com/username/bayc-eth-balance-tracker.git](https://github.com/enrichoalkalas01/test-d3labs-nodejs-ethereum-blockchain)
    cd bayc-eth-balance-tracker
    ```
 
