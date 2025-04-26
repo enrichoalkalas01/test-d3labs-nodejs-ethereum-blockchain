@@ -37,6 +37,7 @@ Project ini adalah REST API sederhana menggunakan **Node.js** dan **Ethers.js** 
 
 3. **Buat file `.env`**
    ```
+   PORT=3000
    ALCHEMY_API_URL=https://eth-mainnet.g.alchemy.com/v2/your_alchemy_api_key
    ALCHEMY_API_KEY=your_alchemy_api_key
    # Atau bisa juga pakai Infura
@@ -52,7 +53,7 @@ Project ini adalah REST API sederhana menggunakan **Node.js** dan **Ethers.js** 
 
 API ini memiliki 1 endpoint utama:
 
-### `GET /handlerWeb3`
+### `GET /api/eth-value`
 
 **Response:**
 ```json
@@ -74,7 +75,7 @@ API ini memiliki 1 endpoint utama:
 ## Contoh cURL Request
 
 ```bash
-curl -X GET http://localhost:3000/handlerWeb3 \
+curl -X GET http://localhost:3000/api/eth-value \
   -H "Content-Type: application/json"
 ```
 
